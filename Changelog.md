@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo/releases).
 
+## v0.4.1 - reForge Support
+
+- **Runs on reForge (Gradio 6)** - the tag panels show up under the prompts again, in txt2img and img2img; before, they ended up at the bottom of the page. Forge Neo is unchanged
+
 ## v0.4.0 - Long Tags & Card Previews
 
 > Long tags stay inside their box, and the Extra Networks panel loads faster.
