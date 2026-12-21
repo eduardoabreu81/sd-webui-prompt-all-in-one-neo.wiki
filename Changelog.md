@@ -2,6 +2,12 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo/releases).
 
+## v0.5.0 - Video Previews and LoRA Manager Metadata
+
+- **Video previews on the cards** - LoRAs with an `.mp4` or `.webm` preview (Forge Neo accepts them) now show a still frame from the middle of the video on the Extra Networks cards, and the info popup plays the video. Before, these cards fell back to the Civitai image or the placeholder ([#13](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo/issues/13)), thanks to [@jobobby04](https://github.com/jobobby04), whose frame extraction from [#9](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo/pull/9) this is based on
+- **ComfyUI LoRA Manager metadata** - the info popup reads the `.metadata.json` files that [ComfyUI LoRA Manager](https://github.com/willmiao/ComfyUI-Lora-Manager) saves next to your models: model name, base model, trigger words, description and Civitai link. A name or detail you edited there wins over `.civitai.info`, which fills what is missing ([#14](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo/issues/14)), thanks to [@jobobby04](https://github.com/jobobby04) for the request
+- **Model info with accents** - `.civitai.info` files with accented or non-Latin text are read correctly on Windows
+
 ## v0.4.2 - LoRA Info Popup Fix
 
 - **The LoRA info popup opens next to the LoRA** - when the page was scrolled, the popup you get by hovering a LoRA tag or card showed up out of place. It now opens right under the LoRA, or above it when there is no room below, and stays inside the window
