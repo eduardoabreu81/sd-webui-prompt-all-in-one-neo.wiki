@@ -2,6 +2,14 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-webui-prompt-all-in-one-neo/releases).
 
+## v0.4.2 - LoRA Info Popup Fix
+
+- **The LoRA info popup opens next to the LoRA** - when the page was scrolled, the popup you get by hovering a LoRA tag or card showed up out of place. It now opens right under the LoRA, or above it when there is no room below, and stays inside the window
+- **Steady preview** - the preview in the popup has a fixed size, so a wide preview no longer stretches the popup and the popup no longer jumps when the image finishes loading
+- **Trigger words easier to click** - the popup stays open while the mouse moves from the LoRA into it
+- **LoRA card thumbnails fill the card** - in the Extra Networks tab of the tag panel
+- Based on a fix in the fork by [@tenfour2525104](https://github.com/tenfour2525104), thanks!
+
 ## v0.4.1 - reForge Support
 
 - **Runs on reForge (Gradio 6)** - the tag panels show up under the prompts again, in txt2img and img2img; before, they ended up at the bottom of the page. Forge Neo is unchanged
